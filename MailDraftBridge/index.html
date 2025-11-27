@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="he">
+<head>
+  <meta charset="utf-8" />
+  <title>Open Outlook Drafts - Demo</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <style>
+    body { font-family: Arial, sans-serif; padding: 20px; direction: rtl; }
+    label { display:block; margin-top:10px; }
+    input, textarea { width:100%; padding:8px; box-sizing:border-box; }
+    button { margin-top:12px; padding:10px 16px; background:#ffc40b; border:none; cursor:pointer; }
+    .note { margin-top:10px; font-size:0.9em; color:#444; }
+  </style>
+  <link rel="stylesheet" href="css.css">
+</head>
+<body>
+  <h2>שליחת נתונים לפתיחת טיוטות ב-Outlook (Demo)</h2>
+
+  <form id="mailForm">
+    <label>נושא
+      <input type="text" id="subject" required />
+    </label>
+
+    <label>נמענים (מופרדים בפסיק)
+      <input type="text" id="recipients" placeholder="alice@example.com, bob@example.com" required />
+    </label>
+
+    <label>גוף ההודעה
+      <textarea id="body" rows="6" required></textarea>
+    </label>
+
+    <label>קובץ מצורף (Resume)
+      <input type="file" id="attachment" />
+    </label>
+
+<div class="button-container">
+    <button type="submit">שלח לפתיחת טיוטות</button>
+  </div>
+  </form>
+
+  <script src="app.js"></script>
+</body>
+</html>
